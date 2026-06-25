@@ -44,6 +44,16 @@ Three customer segments emerged consistently across runs:
 ## Tools
 Python, Pandas, NumPy, SQLite, Scikit-learn, Matplotlib, Seaborn, Plotly
 
+## How to Run
+
+```bash
+git clone https://github.com/Showmemypath/rfm-customer-segmentation-kmeans.git
+cd rfm-customer-segmentation-kmeans
+pip install -r requirements.txt
+```
+
+Open `rfm-customer-segmentation-kmeans.ipynb` in Jupyter and run all cells. The dataset downloads automatically via `kagglehub` and the SQLite database is generated on first run.
+
 ## Project Structure
 ```
 ├── rfm-customer-segmentation-kmeans.ipynb       # Full analysis: cleaning, SQL feature engineering, EDA, modeling, evaluation
